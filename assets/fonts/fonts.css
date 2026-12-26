@@ -8,5 +8,5 @@
 }
 
 body, button, input, select, textarea {
-    font-family: 'Peyda', Tahoma, sans-serif;
+    font-family: 'Peyda', Tahoma, sans-serif !important;
 }
